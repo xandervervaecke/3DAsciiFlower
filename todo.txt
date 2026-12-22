@@ -1,2 +1,0 @@
-Mesh.cpp -> in vbo en vao plaatsen
-Shader.cpp
